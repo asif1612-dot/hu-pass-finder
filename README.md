@@ -16,6 +16,5 @@ OpenLayers web map with a passenger category, please search a place or click the
 | Base map, geocoding | OpenStreetMap, Nominatim (ODbL) | open |
 | County boundaries | @amcharts/amcharts4-geodata (https://www.amcharts.com, linkware licence) | third party |
 
-## Limits
-Straight-line county detection, not real routing. Town-network acceptance and annual passes are not modelled.
+
 
