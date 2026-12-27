@@ -3,7 +3,6 @@ OpenLayers web map. Pick a passenger category, search a place (and optionally a 
 
 **Why it is unique:** the answer depends on both *where* and *who*. Example: a 945 Ft discounted Pest county pass also works on BKK, undercutting the 3,450 Ft Budapest student pass.
 
-No MapServer: 20 static polygons need no map server.
 
 ## Data sources (checked 27 Dec 2026)
 | Data | Source | Type |
