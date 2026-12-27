@@ -1,4 +1,4 @@
-# Which pass? Hungary location-based transport pass finder
+# Hungary location-based transport pass finder
 OpenLayers web map. Pick a passenger category, search a place (and optionally a destination) or click the map; the counties involved are highlighted and valid passes are ranked by price.
 
 **Why it is unique:** the answer depends on both *where* and *who*. Example: a 945 Ft discounted Pest county pass also works on BKK, undercutting the 3,450 Ft Budapest student pass.
