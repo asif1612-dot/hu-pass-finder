@@ -4,7 +4,7 @@ OpenLayers web map with a passenger category, please search a place or click the
 **Why it is unique:** the answer depends on both *where* and *who*. Example: a 945 Ft discounted Pest county pass also works on BKK, undercutting the 3,450 Ft Budapest student pass.
 
 
-## Data sources (checked 27 Dec 2026)
+## Data sources
 | Data | Source | Type |
 |---|---|---|
 | Budapest pass prices | https://bkk.hu/en/tickets-and-passes/prices/ | official |
