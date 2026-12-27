@@ -19,6 +19,3 @@ OpenLayers web map. Pick a passenger category, search a place (and optionally a 
 ## Limits
 Straight-line county detection, not real routing. Town-network acceptance and annual passes are not modelled.
 
-## Run and publish
-Local: `python -m http.server`, open http://localhost:8000 (opening the file directly will not load the counties).
-GitHub Pages: create a public repo, upload all files to its root, then Settings > Pages > Deploy from a branch > main, /(root). Submit `https://<username>.github.io/<repo>/`.
